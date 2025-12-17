@@ -1,0 +1,15 @@
+# Environnement Python
+tf_env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Données
+cats/
+dogs/
+images_test/
+
+# Fichiers temporaires
+*.log
+.DS_Store
